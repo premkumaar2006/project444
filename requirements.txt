@@ -1,0 +1,14 @@
+<<<<<<< HEAD
+streamlit
+pandas
+groq
+python-dotenv
+plotly
+=======
+streamlit
+pandas
+groq
+python-dotenv
+plotly
+>>>>>>> 696ee22d71db22d9bf54803b4951d03001ba6b43
+pytest
